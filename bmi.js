@@ -14,3 +14,14 @@ form.addEventListener("submit", function (e) {
         results.innerHTML = `Your BMI is ${bmi}`;
     }
 })
+
+/// practice code 
+
+const obj = { a: 1, b: 2, c: 3 };
+
+const result = Object.keys(obj).map(key => {
+ if (obj[key] % 2 === 0) {
+ return key;
+ }
+});
+console.log(result);
